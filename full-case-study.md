@@ -58,7 +58,7 @@ The help flow is easy to start. It lets you go back and pick a different issue t
 
 | Support chat: first photo request | Support chat: "no" and chat ended | "I need more help" reply: photo asked again | "I need more help" reply: €2.56 credit offered |
 |---|---|---|---|
-| <img src="assets/01-support-chat-first-photo-request.png" alt="Support chat: first photo request" width="200"> | <img src="assets/02-support-chat-ended.png" alt="Support chat: 'no' and chat ended" width="200"> | <img src="assets/03-escalation-photo-asked-again.png" alt="'I need more help' reply: photo asked again" width="200"> | <img src="assets/04-escalation-credit-offer.png" alt="'I need more help' reply: €2.56 credit offered" width="200"> |
+| <img src="Assets/01-support-chat-first-photo-request.png" alt="Support chat: first photo request" width="200"> | <img src="Assets/02-support-chat-ended.png" alt="Support chat: 'no' and chat ended" width="200"> | <img src="Assets/03-escalation-photo-asked-again.png" alt="'I need more help' reply: photo asked again" width="200"> | <img src="Assets/04-escalation-credit-offer.png" alt="'I need more help' reply: €2.56 credit offered" width="200"> |
 
 **Result:** 3 contacts (the first chat, the escalation, my reply to the agent) and almost two weeks for a €2.56 credit.
 
@@ -142,7 +142,7 @@ Cheap, reversible, and largely aligned with what Ley 10/2025 asks for.
 
 **The proposed flow** (my concept)
 
-![Four screens: report, answer, dispute, notification](assets/05-proposed-flow-wireframe.png)
+![Four screens: report, answer, dispute, notification](Assets/05-proposed-flow-wireframe.png)
 
 ```mermaid
 flowchart TD
