@@ -7,7 +7,7 @@ Independent teardown, not affiliated with Glovo. Based on my own use of the app 
 > **In one minute**
 >
 > - **What I studied:** what happens when a Glovo customer in Barcelona reports a missing item and an automated check rules it not eligible for a refund.
-> - **What I found:** the flow rules on a refund before asking what outcome the customer wants for the issue they raised. After an automated rejection of the refund it doesn’t say why the order wasn’t eligible, and it ends the chat. To dispute it, the customer has to open a new request, which shows no reply time. My case took 3 contacts and almost two weeks before an escalation agent gave me a €2.56 credit. The right outcome was available; it took too long to reach, and cost me time and energy.
+> - **What I found:** the flow rules on a refund before asking what outcome the customer wants for the issue they raised. After an automated rejection of the refund it doesn’t say why the order wasn’t eligible, and it ends the chat. To dispute it, the customer has to open a new request, which shows no reply time. My case took 3 contacts and about two weeks before an escalation agent gave me a €2.56 credit. The right outcome was available; it took too long to reach, and cost me time and energy.
 > - **Why it matters:** in my case, the rejection saved nothing. Glovo credited €2.56 anyway, after 3 agent contacts. At public benchmarks of €2 to €8 per contact, that path cost about €9 to €27 (3 contacts at €2 to €8 each, plus the €2.56 credit), against about €4 to credit me at the first contact. And from 28 Dec 2026, Spain’s Customer Service Act requires a human on request and reasoned answers to complaints.
 > - **What I’d do:** Phase 1 (weeks): ask what the customer wants, explain every “no”, keep the conversation open and route disputes to someone who can overrule. Bring in a person only when they can overrule or the customer asks. Phase 2: auto-credit small claims from customers with a clean history.
 > - **How I’d know it worked:** fewer follow-up contacts per complaint, with refund cost and abuse flat. Then a higher 90-day reorder rate than control group.
@@ -60,12 +60,12 @@ The help flow is easy to start. It lets you go back and pick a different issue t
 |---|---|---|---|
 | <img src="Assets/01-support-chat-first-photo-request.png" alt="Support chat: first photo request" width="200"> | <img src="Assets/02-support-chat-ended.png" alt="Support chat: 'no' and chat ended" width="200"> | <img src="Assets/03-escalation-photo-asked-again.png" alt="'I need more help' reply: photo asked again" width="200"> | <img src="Assets/04-escalation-credit-offer.png" alt="'I need more help' reply: €2.56 credit offered" width="200"> |
 
-**Result:** 3 contacts (the first chat, the escalation, my reply to the agent) and almost two weeks for a €2.56 credit.
+**Result:** 3 contacts (the first chat, the escalation, my reply to the agent) and about two weeks for a €2.56 credit.
 
 ### It’s not only my case
 
 - **Reviews (observed):** 61 of 191 reviews (32%) were about support after an order problem, the largest single theme. Within those (one review can have several tags), 33 mention a refused claim, no solution or a token €1 to €3 credit; 22 mention no reply or a very slow one; 19 mention a bot or no way to reach a person. 11 reviewers said they would leave or switch, 4 of them after a support failure.
-- **Interviews (observed):** one interviewee had almost the same journey with a cold, undercooked meal: a reply with no notification, agents unavailable on follow-up, weeks of back and forth. They let the refund go: *“I stopped ordering from Glovo because I felt they didn’t care enough.”* Another, after a late order, *“couldn’t get a proper answer as to why the order was delayed or how much longer I’d have to wait.”* All six asked, in some form, for easier access to someone who can actually resolve the issue.
+- **Interviews (observed):** one interviewee had almost the same journey with a cold, undercooked meal: a reply they said came with no notification, agents unavailable on follow-up, weeks of back and forth. They let the refund go: *“I stopped ordering from Glovo because I felt they didn’t care enough.”* Another, after a late order, *“couldn’t get a proper answer as to why the order was delayed or how much longer I’d have to wait.”* All six asked, in some form, for easier access to someone who can actually resolve the issue.
 
 ## 4. Why Glovo might have designed it this way
 
