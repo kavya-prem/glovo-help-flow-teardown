@@ -51,8 +51,8 @@ The help flow is easy to start. It lets you go back and pick a different issue t
 3. **The person in the chat couldn’t change the outcome.** A named agent joined, but the decision belonged to the system.
 4. **The chat ended without my OK.** “Chat Ended.” No “is there anything else?”
 5. **The escalation went into a queue with no date.** “I need more help” created a separate request. Expected reply: “as soon as possible”. The chat history I could see started at the agent handover, without my description or the bot’s questions. The agents seemed not to have them either, since they asked me to explain again.
-6. **The reply was easy to miss and asked me to start again.** An agent replied the same evening, but I got no notification and only saw it a few days later. The agent asked for a photo of the food and for the issue to be explained again. By then the food was gone.
-7. **The escalation agent fixed it, almost two weeks later.** I replied that I couldn’t photograph food eaten days earlier, and asked why it had been assumed that I wanted a refund. The agent apologised, gave me a €2.56 Glovo credit and waited for my reply before closing the chat. A good ending, but a slow and frustrating journey.
+6. **The reply was easy to miss and asked me to start again.** An agent replied the same evening, but it was easy to miss and I only saw it a few days later. The agent asked for a photo of the food and for the issue to be explained again. By then the food was gone.
+7. **The escalation agent fixed it.** I replied that I couldn’t photograph food eaten days earlier, and asked why it had been assumed that I wanted a refund. The agent apologised, gave me a €2.56 Glovo credit and waited for my reply before closing the chat. A good ending, but a slow and frustrating journey.
 
 **Screenshots from my case** (names, order number and restaurant hidden)
 
@@ -138,7 +138,7 @@ Cheap, reversible, and largely aligned with what Ley 10/2025 asks for.
 | **Don’t end the chat without the customer’s OK, or until a set time passes with no reply** | Closing early is what creates the second and third contact |
 | **“Talk to a person” always visible; disputes go to someone who can overrule** | A person who can’t change the outcome can’t solve it in one contact. Bring one in only when they can overrule or the customer asks |
 | **Live photo at first contact (gallery as backup), kept with the case history** | The customer never repeats themselves, and perishable evidence is kept |
-| **Show expected reply time, notify on reply, timestamp every reply** | Uncertainty and missed replies drive repeat contacts and silent drop-off |
+| **Show expected reply time, make new replies hard to miss, date every reply** | Uncertainty and missed replies drive repeat contacts and silent drop-off |
 
 **The proposed flow** (my concept)
 
@@ -201,7 +201,7 @@ Decide claims using the customer’s claim history and the restaurant’s histor
 
 | Risk | Mitigation |
 |---|---|
-| Visible disputes increase human workload | Phase 2 rules absorb small claims. Forecast volume before promising reply times |
+| Visible disputes increase human workload | Auto-credit small claims early if disputes cost more than refunds saved. Forecast volume before promising reply times |
 | Reasons reveal how fraud checks work | A short list of approved, customer-safe reasons |
 | Auto-credit attracts abuse | Clean-history rule, live photo, abuse guardrail |
 | Restaurants dispute more charge-backs | Keep the restaurant settlement separate from the customer’s outcome. Don’t charge the restaurant on its track record alone |
